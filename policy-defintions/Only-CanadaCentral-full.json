@@ -1,0 +1,41 @@
+{
+  "properties": {
+    "displayName": "Only-CanadaCentral",
+    "policyType": "Custom",
+    "mode": "All",
+    "description": "Denies any resource that is not being deployed in the Canada Central region.",
+    "metadata": {
+      "category": "CST8919Lab3",
+      "createdBy": "550f0434-776a-4c73-aed0-d9a863840f96",
+      "createdOn": "2026-08-03T06:41:38.7071634Z",
+      "updatedBy": null,
+      "updatedOn": null
+    },
+    "version": "1.0.0",
+    "policyRule": {
+      "if": {
+        "not": {
+          "field": "location",
+          "equals": "canadacentral"
+        }
+      },
+      "then": {
+        "effect": "deny"
+      }
+    },
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "id": "/subscriptions/3dc8f375-ca22-45fc-9409-ca5fd371c516/providers/Microsoft.Authorization/policyDefinitions/0348e695c00752b597d960b6",
+  "type": "Microsoft.Authorization/policyDefinitions",
+  "name": "0348e695c00752b597d960b6",
+  "systemData": {
+    "createdBy": "jcsoftware564@outlook.com",
+    "createdByType": "User",
+    "createdAt": "2026-08-03T06:41:38.6658624Z",
+    "lastModifiedBy": "jcsoftware564@outlook.com",
+    "lastModifiedByType": "User",
+    "lastModifiedAt": "2026-08-03T06:41:38.6658624Z"
+  }
+}

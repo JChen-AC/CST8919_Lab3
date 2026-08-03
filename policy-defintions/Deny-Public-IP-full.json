@@ -1,0 +1,39 @@
+{
+  "properties": {
+    "displayName": "Deny-Public-IP",
+    "policyType": "Custom",
+    "mode": "All",
+    "description": "Prevents creation of Public IP addresses.",
+    "metadata": {
+      "category": "CST8919Lab3",
+      "createdBy": "550f0434-776a-4c73-aed0-d9a863840f96",
+      "createdOn": "2026-08-03T06:54:22.9825787Z",
+      "updatedBy": null,
+      "updatedOn": null
+    },
+    "version": "1.0.0",
+    "policyRule": {
+      "if": {
+        "field": "type",
+        "equals": "Microsoft.Network/publicIPAddresses"
+      },
+      "then": {
+        "effect": "deny"
+      }
+    },
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "id": "/subscriptions/3dc8f375-ca22-45fc-9409-ca5fd371c516/providers/Microsoft.Authorization/policyDefinitions/83d902c89fb15d7497d5b8af",
+  "type": "Microsoft.Authorization/policyDefinitions",
+  "name": "83d902c89fb15d7497d5b8af",
+  "systemData": {
+    "createdBy": "jcsoftware564@outlook.com",
+    "createdByType": "User",
+    "createdAt": "2026-08-03T06:54:22.9671939Z",
+    "lastModifiedBy": "jcsoftware564@outlook.com",
+    "lastModifiedByType": "User",
+    "lastModifiedAt": "2026-08-03T06:54:22.9671939Z"
+  }
+}
